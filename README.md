@@ -16,6 +16,12 @@ Proyecto práctico desarrollado en **ASP.NET Core 8 Web API** siguiendo una estr
 
 ---
 
+## Arquitectura del Proyecto
+
+![Arquitectura RESTful Clean Code de MiPrimerAPI](docs/arquitectura_miprimerapi.png)
+
+---
+
 ## Estructura de Carpetas (Clean Code)
 
 ```text
@@ -83,3 +89,9 @@ MiPrimerAPI/
    - Productos propios: `GET http://localhost:5000/api/product`
    - Usuarios externos (deserializados): `GET http://localhost:5000/api/external/users`
    - Usuarios externos (JSON original): `GET http://localhost:5000/api/external/users/raw`
+
+---
+
+## Evidencia de Ejecución y Pruebas en Vivo
+
+![Evidencia de migración SQL Server y pruebas HTTP en vivo](docs/evidencia_pruebas_api.png)
